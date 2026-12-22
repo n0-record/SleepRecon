@@ -6,7 +6,7 @@
 
 ## How to use
 
-1. Genrate the list of sub_domains and store them into a file named `targets.txt`.
-    - You can use the [SubDomainFinder](SubDomainFinder) script I created(It requires the `subfinder` tool).
-2. Run the `SleepingScan.sh` file.
+1. Generate the list of subdomains and store them in a file named `targets.txt` (one per line; blank lines and `#comments` are skipped).
+    - You can use the [SubDomainFinder](SubDomainFinder) script I created (it requires the `subfinder` tool): `./Subdomain_Finder.sh example.com targets.txt`
+2. Run the `SleepingScan.sh` file from the folder that holds `targets.txt`.
 3. Wait and all your scans will be in the logs folder.
